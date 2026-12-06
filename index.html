@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>商品管理</title>
+<meta name="theme-color" content="#221812">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="商品管理">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<style>
+  :root{
+    color-scheme:dark;
+    --bg:#221812; --surface:#2e211a; --surface2:#3a2a20; --border:#574434;
+    --text:#f4e8d8; --muted:#c9b299; --gold:#f5b301; --red:#f87171; --green:#4ade80;
+  }
+  *{box-sizing:border-box}
+  html{font-size:16px}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--text);line-height:1.55;-webkit-text-size-adjust:100%}
+  .num{font-variant-numeric:tabular-nums}
+  button{font:inherit;cursor:pointer}
+  input,select,textarea{font:inherit;color:var(--text);background:var(--surface2);border:1px solid var(--border);border-radius:8px;padding:9px 10px;width:100%}
+  textarea{resize:vertical}
+  label.flabel{display:block;font-size:12px;color:var(--muted);margin:14px 0 5px}
+
+  .topbar{position:sticky;top:0;z-index:20;display:flex;justify-content:space-between;align-items:center;gap:12px;
+    padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:rgba(34,24,18,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+  .brand{font-size:17px;font-weight:800}
+  .brand small{display:block;font-size:11px;font-weight:400;color:var(--muted)}
+  .upd{font-size:12px;color:var(--muted);white-space:nowrap}
+
+  main{max-width:860px;margin:0 auto;padding:16px 16px calc(40px + env(safe-area-inset-bottom))}
+  .empty{color:var(--muted);font-size:14px;padding:12px 0}
+
+  .pendbar{display:none;background:#3a2c07;border:1px solid #92600a;border-radius:12px;padding:12px 14px;margin-bottom:14px}
+  .pendbar.show{display:block}
+  .pendbar .msg{font-size:14px;font-weight:700;color:var(--gold)}
+  .pendbar .sub{font-size:12px;color:var(--muted);margin-top:2px}
+  .pendbar .row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+  .btn{background:var(--gold);color:#221812;border:0;border-radius:9px;padding:10px 16px;font-weight:800;font-size:14px;min-height:44px}
+  .btn.ghost{background:var(--surface2);color:var(--text);border:1px solid var(--border);font-weight:600}
+  .btn.danger{background:none;color:var(--red);border:1px solid var(--red);font-weight:600}
+  .btn:disabled{opacity:.45;cursor:default}
+
+  .controls{display:flex;gap:8px;margin-bottom:12px}
+  .controls input{flex:1}
+  .controls select{width:auto;flex:none}
+
+  .prod{display:flex;gap:12px;background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:10px 12px;margin-bottom:8px;align-items:center;width:100%;text-align:left;color:inherit}
+  .prod .thumb{flex:none;width:58px;height:58px;border-radius:10px;object-fit:cover;background:var(--surface2);border:1px solid var(--border)}
+  .prod .thumb.noimg{display:flex;align-items:center;justify-content:center;font-size:22px}
+  .prod-main{flex:1;min-width:0}
+  .prod .title{font-size:15px;font-weight:600;line-height:1.4;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .prod .meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:4px;font-size:12px;color:var(--muted);align-items:center}
+  .chip{font-size:11px;font-weight:700;border-radius:99px;padding:1px 8px;border:1px solid var(--border);color:var(--muted)}
+  .chip.active{color:var(--green);border-color:#166534}
+  .chip.draft{color:var(--gold);border-color:#92600a}
+  .rating{color:var(--gold);font-weight:700}
+  .pend-badge{background:var(--gold);color:#221812;border-radius:99px;font-size:11px;font-weight:800;padding:2px 8px;white-space:nowrap}
+
+  /* editor */
+  .backbtn{background:none;border:0;color:var(--gold);font-weight:700;font-size:15px;padding:8px 0;min-height:44px}
+  .ed-head{display:flex;gap:12px;align-items:flex-start}
+  .ed-head img{width:74px;height:74px;border-radius:12px;object-fit:cover;background:var(--surface2);border:1px solid var(--border)}
+  .ed-head .t{font-size:17px;font-weight:800;line-height:1.4}
+  .ed-head .m{font-size:13px;color:var(--muted);margin-top:3px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .imgrow{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+  .imgrow img{flex:none;width:44px;height:44px;border-radius:8px;object-fit:cover;background:var(--surface2);border:1px solid var(--border)}
+  .imgrow input{flex:1;min-width:0;font-size:13px}
+  .imgrow .mini{flex:none;width:40px;height:40px;border-radius:8px;background:var(--surface2);color:var(--text);border:1px solid var(--border);font-size:15px}
+  details.rev{background:var(--surface);border:1px solid var(--border);border-radius:12px;padding:10px 12px;margin-bottom:8px}
+  details.rev summary{cursor:pointer;font-weight:700;font-size:14px;min-height:32px}
+  details.rev summary .filled{color:var(--gold);font-size:12px;font-weight:700;margin-left:6px}
+  .ed-actions{display:flex;gap:8px;margin-top:20px;flex-wrap:wrap}
+  .note{font-size:12px;color:var(--muted);margin-top:14px}
+  #toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(20px);background:var(--gold);color:#221812;font-weight:800;font-size:14px;border-radius:99px;padding:10px 20px;opacity:0;pointer-events:none;transition:.25s;z-index:50}
+  #toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  footer{color:#8a715c;font-size:11px;text-align:center;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
+</style>
+</head>
+<body>
+<header class="topbar">
+  <span class="brand">商品管理<small>WanWan Select（GitHub版）</small></span>
+  <span style="display:flex;align-items:center;gap:10px">
+    <span class="upd" id="updated"></span>
+    <button class="btn ghost" id="settingsbtn" style="min-height:40px;padding:8px 12px">⚙️ 設定</button>
+  </span>
+</header>
+<main>
+  <div id="list-view">
+    <div class="pendbar" id="pendbar">
+      <div class="msg" id="pendmsg"></div>
+      <div class="sub">編集はこの端末の中にだけ保存されています。「Shopifyへ送信」（⚙️設定でGitHubの鍵を登録）で送ると自動で反映されます。コピーしたJSONを渡す方法も使えます。</div>
+      <div class="row">
+        <button class="btn" id="submitbtn">Shopifyへ送信</button>
+        <button class="btn ghost" id="copybtn">編集内容をコピー</button>
+        <button class="btn ghost" id="discardall">全ての編集を破棄</button>
+      </div>
+      <div class="sub" id="submitmsg"></div>
+    </div>
+    <div class="controls">
+      <input id="search" type="search" placeholder="商品名で検索">
+      <select id="status-filter">
+        <option value="">すべて</option>
+        <option value="ACTIVE">公開中</option>
+        <option value="DRAFT">下書き</option>
+        <option value="ARCHIVED">アーカイブ</option>
+      </select>
+    </div>
+    <div id="products"></div>
+  </div>
+
+  <div id="editor-view" style="display:none">
+    <button class="backbtn" id="backbtn">← 一覧へ戻る</button>
+    <div id="editor"></div>
+  </div>
+
+  <div id="settings-view" style="display:none">
+    <button class="backbtn" id="settings-back">← 一覧へ戻る</button>
+    <h2 style="font-size:18px;margin:6px 0 4px">設定</h2>
+    <p class="note" style="margin-top:4px">GitHubの鍵（Fine-grained personal access token）を登録すると、編集をこのアプリからそのまま送信できるようになります。</p>
+    <label class="flabel">GitHubの鍵（トークン）</label>
+    <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
+    <p class="note">GitHubの鍵はこの端末の中だけに保存されます。リポジトリやサーバーには保存されません。</p>
+    <p class="note">鍵の作り方：GitHub の Settings → Developer settings → Personal access tokens → Fine-grained tokens で、対象リポジトリを「wanwan-products」だけに絞り、Repository permissions の「Contents」を「Read and write」にした鍵を作って貼ってください。</p>
+    <div class="ed-actions">
+      <button class="btn" id="token-save">鍵を保存</button>
+      <button class="btn danger" id="token-clear">鍵を削除</button>
+    </div>
+    <p class="note" id="token-status"></p>
+  </div>
+</main>
+<footer>商品データは毎日自動で更新されます（編集は端末内に保存）</footer>
+<div id="toast"></div>
+
+<script>
+const LS_KEY = 'wanwan_products_edits_v1';
+const TOKEN_KEY = 'wanwan_products_gh_token_v1';
+const SENT_KEY = 'wanwan_products_sent_v1';
+const GH_OWNER = 'towachyo-cloud';
+const GH_REPO = 'wanwan-products';
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const yen = n => (n === '' || n == null) ? '—' : '¥' + Number(n).toLocaleString('ja-JP');
+const STATUS_LABEL = { ACTIVE: '公開中', DRAFT: '下書き', ARCHIVED: 'アーカイブ' };
+let DATA = null;
+let EDITS = loadEdits();
+let SENT = loadSent();
+let currentId = null;
+
+function getToken(){
+  try { return localStorage.getItem(TOKEN_KEY) || ''; } catch (e) { return ''; }
+}
+function loadSent(){
+  try { return JSON.parse(localStorage.getItem(SENT_KEY) || '{}'); } catch (e) { return {}; }
+}
+function saveSent(){
+  try { localStorage.setItem(SENT_KEY, JSON.stringify(SENT)); } catch (e) {}
+}
+
+function loadEdits(){
+  try { return JSON.parse(localStorage.getItem(LS_KEY) || '{}'); } catch (e) { return {}; }
+}
+function saveEdits(){
+  try { localStorage.setItem(LS_KEY, JSON.stringify(EDITS)); } catch (e) { /* 保存できない環境では保持しない */ }
+}
+function toast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg; t.classList.add('show');
+  setTimeout(() => t.classList.remove('show'), 2200);
+}
+function baseOf(p){
+  return {
+    title: p.title, status: p.status, description: p.description || '',
+    rating: p.rating || '', reviewCount: p.reviewCount || '', ratingNote: p.ratingNote || '',
+    images: [...(p.images || [])],
+    reviews: (p.reviews || []).map(r => ({ name: r.name || '', stars: r.stars || '', text: r.text || '' }))
+  };
+}
+function effective(p){
+  const e = EDITS[p.id];
+  return e ? e.values : baseOf(p);
+}
+function isEdited(p){
+  if (!EDITS[p.id]) return false;
+  return JSON.stringify(EDITS[p.id].values) !== JSON.stringify(baseOf(p));
+}
+function editedProducts(){
+  return (DATA.products || []).filter(isEdited);
+}
+
+/* ===== 一覧 ===== */
+function renderPendbar(){
+  const n = editedProducts().length;
+  const bar = document.getElementById('pendbar');
+  bar.classList.toggle('show', n > 0);
+  if (n) document.getElementById('pendmsg').textContent = `未送信の編集あり（${n}件の商品）`;
+}
+function renderList(){
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const st = document.getElementById('status-filter').value;
+  const el = document.getElementById('products');
+  const rows = (DATA.products || []).filter(p => {
+    if (st && p.status !== st) return false;
+    if (q && !(p.title.toLowerCase().includes(q) || (p.handle || '').toLowerCase().includes(q))) return false;
+    return true;
+  });
+  if (!rows.length){ el.innerHTML = '<div class="empty">該当する商品がありません</div>'; return; }
+  el.innerHTML = rows.map(p => {
+    const v = effective(p);
+    const img = v.images[0]
+      ? `<img class="thumb" src="${esc(v.images[0])}" alt="" loading="lazy">`
+      : '<span class="thumb noimg">🐾</span>';
+    const rating = v.rating ? `<span class="rating">★${esc(v.rating)}${v.reviewCount ? `（${esc(v.reviewCount)}件）` : ''}</span>` : '';
+    const revN = v.reviews.filter(r => r.name || r.text).length;
+    return `<button class="prod" onclick="openEditor('${esc(p.id)}')">
+      ${img}
+      <span class="prod-main">
+        <span class="title">${esc(v.title)}</span>
+        <span class="meta">
+          <span class="num">${yen(p.price)}</span>
+          <span class="chip ${p.status === 'ACTIVE' ? 'active' : p.status === 'DRAFT' ? 'draft' : ''}">${STATUS_LABEL[p.status] || esc(p.status)}</span>
+          ${rating}
+          ${revN ? `<span>レビューカード ${revN}件</span>` : ''}
+        </span>
+      </span>
+      ${isEdited(p) ? '<span class="pend-badge">未送信の編集あり</span>' : (SENT[p.id] ? '<span class="pend-badge" style="background:none;border:1px solid var(--gold);color:var(--gold)">反映待ち</span>' : '')}
+    </button>`;
+  }).join('');
+  renderPendbar();
+}
+
+/* ===== 編集 ===== */
+function stage(p, values){
+  if (JSON.stringify(values) === JSON.stringify(baseOf(p))) delete EDITS[p.id];
+  else EDITS[p.id] = { shopifyId: p.id, title: p.title, updatedAt: new Date().toISOString(), values };
+  saveEdits();
+}
+function openEditor(id){
+  currentId = id;
+  const p = DATA.products.find(x => x.id === id);
+  const v = effective(p);
+  document.getElementById('list-view').style.display = 'none';
+  document.getElementById('editor-view').style.display = '';
+  const imgRows = v.images.map((u, i) => imgRow(u, i)).join('');
+  const revBlocks = v.reviews.map((r, i) => `
+    <details class="rev">
+      <summary>レビューカード ${i + 1}${(r.name || r.text) ? '<span class="filled">入力あり</span>' : ''}</summary>
+      <label class="flabel">名前</label>
+      <input data-f="rev-name" data-i="${i}" value="${esc(r.name)}" placeholder="例：M.K">
+      <label class="flabel">星（1〜5）</label>
+      <select data-f="rev-stars" data-i="${i}">
+        <option value="" ${r.stars === '' ? 'selected' : ''}>未設定</option>
+        ${[1,2,3,4,5].map(n => `<option value="${n}" ${String(r.stars) === String(n) ? 'selected' : ''}>${n}</option>`).join('')}
+      </select>
+      <label class="flabel">本文</label>
+      <textarea data-f="rev-text" data-i="${i}" rows="3" placeholder="レビュー本文">${esc(r.text)}</textarea>
+    </details>`).join('');
+  document.getElementById('editor').innerHTML = `
+    <div class="ed-head">
+      ${v.images[0] ? `<img src="${esc(v.images[0])}" alt="">` : ''}
+      <div>
+        <div class="t">${esc(v.title)}</div>
+        <div class="m num">価格 ${yen(p.price)} ／ ${esc(p.handle || '')}</div>
+        ${isEdited(p) ? '<span class="pend-badge">未送信の編集あり</span>' : ''}
+      </div>
+    </div>
+    <label class="flabel">商品名</label>
+    <input id="f-title" value="${esc(v.title)}">
+    <label class="flabel">公開状態</label>
+    <select id="f-status">
+      ${['ACTIVE','DRAFT','ARCHIVED'].map(s => `<option value="${s}" ${v.status === s ? 'selected' : ''}>${STATUS_LABEL[s]}</option>`).join('')}
+    </select>
+    <label class="flabel">説明文</label>
+    <textarea id="f-desc" rows="8">${esc(v.description)}</textarea>
+    <div class="grid2">
+      <div><label class="flabel">評価（星）</label><input id="f-rating" value="${esc(v.rating)}" placeholder="例：4.6" inputmode="decimal"></div>
+      <div><label class="flabel">レビュー件数</label><input id="f-count" value="${esc(v.reviewCount)}" placeholder="例：4,888"></div>
+    </div>
+    <label class="flabel">評価の補足テキスト</label>
+    <input id="f-note" value="${esc(v.ratingNote)}" placeholder="例：（同カテゴリ商品の実績）">
+    <label class="flabel">商品画像（URL・上から順に表示）</label>
+    <div id="imglist">${imgRows}</div>
+    <div class="imgrow">
+      <input id="img-add" placeholder="画像URLを貼って追加">
+      <button class="mini" id="img-add-btn" title="追加">＋</button>
+    </div>
+    <label class="flabel">レビューカード（最大10件）</label>
+    <div id="revlist">${revBlocks}</div>
+    <div class="ed-actions">
+      <button class="btn ghost" id="copy-one">この商品の編集をコピー</button>
+      <button class="btn danger" id="discard-one">この商品の編集を破棄</button>
+    </div>
+    <p class="note">入力すると自動でこの端末に保存されます（未送信の編集として一覧に表示）。一覧の「Shopifyへ送信」から送ると自動で反映されます。</p>`;
+  bindEditor(p);
+  window.scrollTo(0, 0);
+}
+function imgRow(u, i){
+  return `<div class="imgrow" data-i="${i}">
+    <img src="${esc(u)}" alt="" onerror="this.style.visibility='hidden'">
+    <input data-f="img" data-i="${i}" value="${esc(u)}">
+    <button class="mini" data-act="up" data-i="${i}" title="上へ">↑</button>
+    <button class="mini" data-act="down" data-i="${i}" title="下へ">↓</button>
+    <button class="mini" data-act="del" data-i="${i}" title="削除">✕</button>
+  </div>`;
+}
+function collect(p){
+  const v = effective(p);
+  const values = {
+    title: document.getElementById('f-title').value,
+    status: document.getElementById('f-status').value,
+    description: document.getElementById('f-desc').value,
+    rating: document.getElementById('f-rating').value.trim(),
+    reviewCount: document.getElementById('f-count').value.trim(),
+    ratingNote: document.getElementById('f-note').value.trim(),
+    images: [...document.querySelectorAll('#imglist [data-f="img"]')].map(el => el.value.trim()).filter(Boolean),
+    reviews: v.reviews.map((r, i) => ({
+      name: document.querySelector(`[data-f="rev-name"][data-i="${i}"]`).value.trim(),
+      stars: document.querySelector(`[data-f="rev-stars"][data-i="${i}"]`).value,
+      text: document.querySelector(`[data-f="rev-text"][data-i="${i}"]`).value.trim()
+    }))
+  };
+  return values;
+}
+function bindEditor(p){
+  const ed = document.getElementById('editor');
+  ed.addEventListener('input', () => { stage(p, collect(p)); renderPendbar(); markBadge(p); });
+  ed.addEventListener('change', () => { stage(p, collect(p)); renderPendbar(); markBadge(p); });
+  document.getElementById('img-add-btn').addEventListener('click', () => {
+    const inp = document.getElementById('img-add');
+    const url = inp.value.trim();
+    if (!url) return;
+    const values = collect(p);
+    values.images.push(url);
+    stage(p, values);
+    openEditor(p.id);
+  });
+  document.getElementById('imglist').addEventListener('click', e => {
+    const btn = e.target.closest('[data-act]');
+    if (!btn) return;
+    const i = Number(btn.dataset.i);
+    const values = collect(p);
+    if (btn.dataset.act === 'del') values.images.splice(i, 1);
+    if (btn.dataset.act === 'up' && i > 0) [values.images[i - 1], values.images[i]] = [values.images[i], values.images[i - 1]];
+    if (btn.dataset.act === 'down' && i < values.images.length - 1) [values.images[i + 1], values.images[i]] = [values.images[i], values.images[i + 1]];
+    stage(p, values);
+    openEditor(p.id);
+  });
+  document.getElementById('discard-one').addEventListener('click', () => {
+    delete EDITS[p.id]; saveEdits(); openEditor(p.id); toast('編集を破棄しました');
+  });
+  document.getElementById('copy-one').addEventListener('click', () => {
+    const one = EDITS[p.id] ? { [p.id]: EDITS[p.id] } : {};
+    copyText(JSON.stringify(one, null, 2)).then(() => toast('コピーしました'));
+  });
+}
+function markBadge(p){
+  /* 編集中バッジは一覧に戻った時に反映される。編集中画面では何もしない */
+}
+function closeEditor(){
+  currentId = null;
+  document.getElementById('editor-view').style.display = 'none';
+  document.getElementById('list-view').style.display = '';
+  renderList();
+}
+
+/* ===== コピー ===== */
+async function copyText(text){
+  try { await navigator.clipboard.writeText(text); return; }
+  catch (e) {
+    const ta = document.createElement('textarea');
+    ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select();
+    document.execCommand('copy'); ta.remove();
+  }
+}
+document.getElementById('copybtn').addEventListener('click', () => {
+  const out = {};
+  for (const p of editedProducts()) out[p.id] = EDITS[p.id];
+  copyText(JSON.stringify(out, null, 2)).then(() => toast('編集内容をコピーしました'));
+});
+document.getElementById('discardall').addEventListener('click', () => {
+  EDITS = {}; saveEdits(); renderList(); toast('全ての編集を破棄しました');
+});
+document.getElementById('backbtn').addEventListener('click', closeEditor);
+document.getElementById('search').addEventListener('input', renderList);
+document.getElementById('status-filter').addEventListener('change', renderList);
+
+/* ===== 設定（GitHubの鍵） ===== */
+function renderTokenStatus(){
+  const has = !!getToken();
+  document.getElementById('token-status').textContent = has
+    ? '状態：鍵は設定済みです。「Shopifyへ送信」が使えます。'
+    : '状態：鍵は未設定です。未設定の間は「編集内容をコピー」だけが使えます。';
+  const sb = document.getElementById('submitbtn');
+  if (sb) sb.disabled = !has;
+}
+function openSettings(){
+  document.getElementById('list-view').style.display = 'none';
+  document.getElementById('editor-view').style.display = 'none';
+  document.getElementById('settings-view').style.display = '';
+  document.getElementById('token-input').value = getToken();
+  renderTokenStatus();
+  window.scrollTo(0, 0);
+}
+function closeSettings(){
+  document.getElementById('settings-view').style.display = 'none';
+  document.getElementById('list-view').style.display = '';
+  renderList();
+}
+document.getElementById('settingsbtn').addEventListener('click', openSettings);
+document.getElementById('settings-back').addEventListener('click', closeSettings);
+document.getElementById('token-save').addEventListener('click', () => {
+  const v = document.getElementById('token-input').value.trim();
+  try {
+    if (v) localStorage.setItem(TOKEN_KEY, v); else localStorage.removeItem(TOKEN_KEY);
+  } catch (e) {}
+  renderTokenStatus();
+  toast(v ? '鍵を保存しました' : '鍵を削除しました');
+});
+document.getElementById('token-clear').addEventListener('click', () => {
+  try { localStorage.removeItem(TOKEN_KEY); } catch (e) {}
+  document.getElementById('token-input').value = '';
+  renderTokenStatus();
+  toast('鍵を削除しました');
+});
+
+/* ===== Shopifyへ送信（GitHub Contents API で edits.json へ書き込み） ===== */
+function b64encode(str){
+  const bytes = new TextEncoder().encode(str);
+  let bin = '';
+  const CHUNK = 0x8000;
+  for (let i = 0; i < bytes.length; i += CHUNK) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CHUNK));
+  return btoa(bin);
+}
+function b64decode(b64){
+  const bin = atob(String(b64).replace(/\s/g, ''));
+  const bytes = new Uint8Array(bin.length);
+  for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+  return new TextDecoder().decode(bytes);
+}
+async function ghContents(method, body){
+  const token = getToken();
+  const url = `https://api.github.com/repos/${GH_OWNER}/${GH_REPO}/contents/edits.json`;
+  const res = await fetch(url, {
+    method,
+    headers: {
+      'Authorization': 'Bearer ' + token,
+      'Accept': 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      ...(body ? { 'Content-Type': 'application/json' } : {})
+    },
+    ...(body ? { body: JSON.stringify(body) } : {})
+  });
+  return res;
+}
+async function submitEdits(){
+  const msg = document.getElementById('submitmsg');
+  const btn = document.getElementById('submitbtn');
+  const targets = editedProducts();
+  if (!targets.length){ toast('送信する編集がありません'); return; }
+  if (!getToken()){ msg.textContent = '先に⚙️設定からGitHubの鍵を登録してください。'; return; }
+  btn.disabled = true;
+  msg.textContent = '送信中…';
+  try {
+    let sha = null, remote = {};
+    const getRes = await ghContents('GET');
+    if (getRes.ok){
+      const j = await getRes.json();
+      sha = j.sha;
+      try { remote = JSON.parse(b64decode(j.content) || '{}'); } catch (e) { remote = {}; }
+    } else if (getRes.status !== 404){
+      throw new Error('edits.json の取得に失敗しました（' + getRes.status + '）。鍵の権限を確認してください。');
+    }
+    const merged = { ...remote };
+    for (const p of targets) merged[p.id] = EDITS[p.id];
+    const putBody = { message: 'edits: アプリから編集を送信', content: b64encode(JSON.stringify(merged, null, 2)) };
+    if (sha) putBody.sha = sha;
+    const putRes = await ghContents('PUT', putBody);
+    if (!putRes.ok) throw new Error('送信に失敗しました（' + putRes.status + '）。鍵がこのリポジトリの Contents 書き込み権限を持っているか確認してください。');
+    for (const p of targets){
+      SENT[p.id] = { values: EDITS[p.id].values, sentAt: new Date().toISOString() };
+      delete EDITS[p.id];
+    }
+    saveEdits(); saveSent();
+    msg.textContent = '';
+    renderList();
+    toast('送信しました。反映待ちです');
+  } catch (e) {
+    msg.textContent = '送信できませんでした：' + (e.message || e);
+  } finally {
+    btn.disabled = false;
+    renderTokenStatus();
+  }
+}
+document.getElementById('submitbtn').addEventListener('click', submitEdits);
+
+fetch('data.json', { cache: 'no-store' }).then(r => r.json()).then(d => {
+  DATA = d;
+  if (d.updatedAt) document.getElementById('updated').textContent = '更新 ' + d.updatedAt.slice(5, 10) + ' ' + d.updatedAt.slice(11, 16);
+  /* 送信した内容が data.json に反映されていたら「反映待ち」を解除 */
+  let changed = false;
+  for (const id of Object.keys(SENT)){
+    const p = DATA.products.find(x => x.id === id);
+    if (p && JSON.stringify(baseOf(p)) === JSON.stringify(SENT[id].values)){ delete SENT[id]; changed = true; }
+  }
+  if (changed) saveSent();
+  renderList();
+  renderTokenStatus();
+}).catch(() => {
+  document.getElementById('products').innerHTML = '<div class="empty">データを読み込めませんでした</div>';
+});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+</script>
+</body>
+</html>
