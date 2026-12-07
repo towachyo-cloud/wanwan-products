@@ -93,6 +93,7 @@
   <span class="brand">商品管理<small>WanWan Select（GitHub版）</small></span>
   <span style="display:flex;align-items:center;gap:10px">
     <span class="upd" id="updated"></span>
+    <button class="btn ghost" id="updatebtn" style="min-height:40px;padding:8px 12px">↻ 更新</button>
     <button class="btn ghost" id="settingsbtn" style="min-height:40px;padding:8px 12px">⚙️ 設定</button>
   </span>
 </header>
@@ -128,6 +129,12 @@
   <div id="settings-view" style="display:none">
     <button class="backbtn" id="settings-back">← 一覧へ戻る</button>
     <h2 style="font-size:18px;margin:6px 0 4px">設定</h2>
+    <label class="flabel">アプリの更新</label>
+    <p class="note" style="margin-top:0">新しい機能が入ったときは、このボタンで最新版に更新できます。編集中の内容と鍵は消えません。</p>
+    <div class="ed-actions">
+      <button class="btn" id="app-update">アプリを最新に更新</button>
+    </div>
+    <p class="note" id="update-status"></p>
     <p class="note" style="margin-top:4px">GitHubの鍵（Fine-grained personal access token）を登録すると、編集をこのアプリからそのまま送信できるようになります。</p>
     <label class="flabel">GitHubの鍵（トークン）</label>
     <input id="token-input" type="password" placeholder="github_pat_…" autocomplete="off">
@@ -435,6 +442,26 @@ document.getElementById('discardall').addEventListener('click', () => {
 document.getElementById('backbtn').addEventListener('click', closeEditor);
 document.getElementById('search').addEventListener('input', renderList);
 document.getElementById('status-filter').addEventListener('change', renderList);
+
+/* ===== アプリの強制更新（古いキャッシュを消して最新版を読み直す） ===== */
+async function forceUpdate(statusEl){
+  if (statusEl) statusEl.textContent = '更新中…';
+  toast('最新版に更新しています…');
+  try {
+    if ('serviceWorker' in navigator) {
+      const regs = await navigator.serviceWorker.getRegistrations();
+      await Promise.all(regs.map(r => r.unregister()));
+    }
+    if (window.caches) {
+      const keys = await caches.keys();
+      await Promise.all(keys.map(k => caches.delete(k)));
+    }
+  } catch (e) { /* 掃除に失敗しても再読み込みは試す */ }
+  location.replace('./?v=' + Date.now());
+}
+document.getElementById('updatebtn').addEventListener('click', () => forceUpdate(null));
+document.getElementById('app-update').addEventListener('click', () =>
+  forceUpdate(document.getElementById('update-status')));
 
 /* ===== 設定（GitHubの鍵） ===== */
 function renderTokenStatus(){
