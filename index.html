@@ -351,10 +351,22 @@ function collect(p){
   };
   return values;
 }
+let editorBound = false;
 function bindEditor(p){
   const ed = document.getElementById('editor');
-  ed.addEventListener('input', () => { stage(p, collect(p)); renderPendbar(); markBadge(p); });
-  ed.addEventListener('change', () => { stage(p, collect(p)); renderPendbar(); markBadge(p); });
+  /* #editor 自体への input/change は一度だけ登録する。以前は openEditor のたびに
+     追加され、過去に開いた全商品へ現在の入力内容が書き込まれる事故が起きた。
+     ハンドラ内ではキャプチャした p ではなく currentId から現在の商品を引く。 */
+  if (!editorBound){
+    editorBound = true;
+    const stageCurrent = () => {
+      const cur = (DATA.products || []).find(x => x.id === currentId);
+      if (!cur) return;
+      stage(cur, collect(cur)); renderPendbar(); markBadge(cur);
+    };
+    ed.addEventListener('input', stageCurrent);
+    ed.addEventListener('change', stageCurrent);
+  }
   document.getElementById('img-add-btn').addEventListener('click', () => {
     const inp = document.getElementById('img-add');
     const url = inp.value.trim();
