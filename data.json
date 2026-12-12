@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T11:00:55+09:00",
+ "updatedAt": "2026-12-13T01:31:25+09:00",
  "products": [
   {
    "id": "gid://shopify/Product/7840650952771",
@@ -2271,12 +2271,17 @@
   },
   {
    "id": "gid://shopify/Product/15534439727171",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "フリースコート フーディータイプ（Dリング付き）",
    "status": "ACTIVE",
    "handle": "fleece-coat-hoodie",
    "price": "4980",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p02_main.jpg?v=1797089145",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p02_sub1.jpg?v=1797089145",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p02_sub2.jpg?v=1797089145",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p02_sub3.jpg?v=1797089145"
+   ],
+   "description": "フード付きフリースコート。背中のDリングにリードを直接付けられるので、服の上からそのままお散歩に行けます。\n小型〜中型犬向け。サイズは首回り・胸囲・着丈を測ってお選びください。\nカラー\nブラック／レッド／コーヒー\nサイズ表\n\nサイズ\n首回り\n胸囲\n着丈\n体重目安\n\nS\n27cm\n35cm\n25cm\n1.5〜3kg\n\nM\n32cm\n40cm\n30cm\n3〜5kg\n\nL\n35cm\n45cm\n35cm\n5.5〜8kg\n\n※手作業による採寸のため、1〜2cmほどの誤差が生じる場合があります。サイズ選びに迷う場合は、胸囲を基準に大きめをお選びください。",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -2345,12 +2350,17 @@
   },
   {
    "id": "gid://shopify/Product/15534440448067",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "クリスマス柄ニットセーター",
    "status": "ACTIVE",
    "handle": "christmas-knit-sweater",
    "price": "3980",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p04_main.jpg?v=1797089160",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p04_sub1.jpg?v=1797089161",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p04_sub2.jpg?v=1797089161",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p04_sub3.jpg?v=1797089161"
+   ],
+   "description": "クリスマスシーズン限定のニットセーター。伸縮性のある編地で着せやすく、写真撮影やイベントにもぴったりです。\n小型〜中型犬向け。サイズは首回り・胸囲・着丈を測ってお選びください。\nカラー\nトナカイ柄／雪だるま柄\nサイズ表\n\nサイズ\n首回り\n胸囲\n着丈\n\nS\n28cm\n40cm\n35cm\n\nM\n36cm\n45cm\n38cm\n\nL\n40cm\n49cm\n47cm\n\n※手作業による採寸のため、1〜3cmほどの誤差が生じる場合があります。",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -2419,12 +2429,17 @@
   },
   {
    "id": "gid://shopify/Product/15534440677443",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "恐竜なりきりフリースパーカー",
    "status": "ACTIVE",
    "handle": "dinosaur-hoodie",
    "price": "3280",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p05_main.jpg?v=1797089168",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p05_sub1.jpg?v=1797089168",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p05_sub2.jpg?v=1797089168",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p05_sub3.jpg?v=1797089168"
+   ],
+   "description": "背中のトゲがキュートな恐竜なりきりパーカー。フリース素材であったかく、着るだけで注目の的です。動画撮影や記念撮影にも。\n小型犬向け。サイズは首回り・胸囲・着丈を測ってお選びください。\nサイズ表\n\nサイズ\n胸囲\n着丈\n体重目安\n\nS\n32cm\n20cm\n1.0〜2.0kg\n\nM\n37cm\n25cm\n2.0〜3.0kg\n\nL\n42cm\n30cm\n3.0〜4.0kg\n\n※手作業による採寸のため、1〜2cmほどの誤差が生じる場合があります。サイズ選びに迷う場合は、実寸より2cmほど大きめをお選びください。",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -2493,12 +2508,17 @@
   },
   {
    "id": "gid://shopify/Product/15534440939587",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "ノープル ハーネス＋リードセット（反射材付き）",
    "status": "ACTIVE",
    "handle": "no-pull-harness-set",
    "price": "5480",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p06_main.jpg?v=1797089175",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p06_sub1.jpg?v=1797089175",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p06_sub2.jpg?v=1797089175",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p06_sub3.jpg?v=1797089175"
+   ],
+   "description": "引っ張り癖のある子にもおすすめのノープル設計ハーネスとリードのセット。柔らかい素材で首や脇に負担をかけにくく、反射材付きで夜のお散歩も安心です。\nサイズは胸囲を測ってお選びください。",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -2567,12 +2587,17 @@
   },
   {
    "id": "gid://shopify/Product/15534441168963",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "チェック柄ハーネス＋リードセット（小型犬用）",
    "status": "ACTIVE",
    "handle": "plaid-harness-set",
    "price": "4280",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p07_main.jpg?v=1797089182",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p07_sub1.jpg?v=1797089182",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p07_sub2.jpg?v=1797089182",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p07_sub3.jpg?v=1797089182"
+   ],
+   "description": "おしゃれなチェック柄のハーネスとリードのセット。ベストタイプで着脱しやすく、サイズ調整も可能です。お散歩コーデの主役に。\n小型犬向け。サイズは胸囲を測ってお選びください。\nカラー\nチェック柄レッド／チェック柄ベージュ",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -2641,12 +2666,17 @@
   },
   {
    "id": "gid://shopify/Product/15534441398339",
-   "title": "動く！バウンスピッグボール（電動インタラクティブ）",
+   "title": "ぬいぐるみ スクイーカートイ（アニマル型）",
    "status": "ACTIVE",
    "handle": "plush-squeaky-toy",
    "price": "2398",
-   "images": [],
-   "description": "振動とサウンドで勝手に動き回る電動ボール。ブタさんの鳴き声と予測不能な動きで、わんちゃんの狩猟本能を刺激します。お留守番のお供にも。\n\n※電池・充電仕様はパッケージの表示をご確認ください。小さな部品があるため、遊んでいる間は目を離さないでください。\n\nカラー\n\nレッド／ライトブルー\n\nサイズ・仕様\n\n項目\n\n仕様\n\n本体サイズ\n\n約13×13×15.5cm",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p09_main.jpg?v=1797089189",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p09_sub1.jpg?v=1797089189",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p09_sub2.jpg?v=1797089189",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p09_sub3.jpg?v=1797089189"
+   ],
+   "description": "押すと音が鳴るアニマル型ぬいぐるみトイ。柔らかいフリース素材で、くわえて遊ぶのが大好きな子に。複数集めてプレゼントにもおすすめです。\nカラー\nゾウ／アヒル／ブタ",
    "rating": "4.1",
    "reviewCount": "84",
    "ratingNote": null,
@@ -5396,84 +5426,6 @@
    ]
   },
   {
-   "id": "gid://shopify/Product/15557056036931",
-   "title": "グルーミングバキュームキット（5in1・吸引式）",
-   "status": "ACTIVE",
-   "handle": "grooming-vacuum-kit",
-   "price": "14800",
-   "images": [
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vacuum_main.jpg?v=1796348968",
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vacuum_sub1.jpg?v=1796348968",
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vacuum_sub3.jpg?v=1796348968"
-   ],
-   "description": "ブラッシングやカットで、毛が部屋中に散らかる——そんなお手入れの悩みを解決する、吸引機能付きのグルーミングキットです。とかした毛・カットした毛をその場で吸い取るので、お手入れ後の掃除がぐっとラクに。5種類のアタッチメントを付け替えて、ブラッシングからカット、仕上げの掃除までこれ1台で完結します。\n\n特徴\n\n吸引しながらお手入れ：抜けた毛・カットした毛をホースでそのまま吸い取るので、毛が舞い散らず、服や床が汚れにくい\n\n5in1のアタッチメント：電動バリカン／グルーミングブラシ／抜け毛ブラシ／ノズルヘッド／クリーニングブラシを付け替えて使えます\n\nガイドコーム付き：カットの長さを選べて、仕上がりをそろえやすい\n\n後片付けが簡単：毛は本体のダストカップに集まるので、たまったら捨てるだけ\n\n犬・猫どちらにも：ワンちゃんにもネコちゃんにもお使いいただけます\n\n使い方\n\n1. 使いたいアタッチメントをホースの先端に取り付けます\n2. 電源を入れて吸引をスタートします\n3. ブラシでとかしながら、またはバリカンでカットしながらお手入れします（毛はそのまま吸い取られます）\n4. 終わったらダストカップを取り外して毛を捨て、フィルターまわりをクリーニングブラシでお掃除してください\n\nよくある質問\n\nQ. 犬にも猫にも使えますか？\nはい、どちらにもお使いいただけます。音や吸引が苦手な子もいるので、最初は短時間から少しずつ慣らしてあげてください。\n\nQ. 毛はどこにたまりますか？\n本体のダストカップに集まります。いっぱいになったら取り外して捨てるだけなので、手が汚れにくいです。\n\nQ. お届けまでどのくらいかかりますか？\nご注文からお届けまで10〜15日ほどいただきます。送料は全国一律¥660、税込¥7,000以上のお買い上げで送料無料です。\n\n※電源仕様（充電方式・対応電圧など）の詳細は、入荷仕様が確定次第このページに追記します。\n※仕様・セット内容は入荷ロットにより異なる場合があります。バリカンを使う際は皮膚を軽く引っ張りながら刃を強く押し当てないでください。本体（モーター部）は水洗いできません。必ず飼い主さんの目の届く範囲でご使用ください。",
-   "rating": null,
-   "reviewCount": null,
-   "ratingNote": null,
-   "reviews": [
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    },
-    {
-     "name": "",
-     "stars": "",
-     "text": "",
-     "image": ""
-    }
-   ]
-  },
-  {
    "id": "gid://shopify/Product/15563393138755",
    "title": "【テスト用・非公開】フード付きレインコート（透明バイザー）",
    "status": "DRAFT",
@@ -6266,6 +6218,85 @@
     "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/p03_sub3_2c6fdbed-7a00-4dc4-b822-2fce3a68a255.jpg?v=1795713781"
    ],
    "description": "【テスト用モック】これはテスト用の下書き商品です。\n中綿入りでしっかり防寒できるジャケットベスト。胸と背中のストラップでフィット感を調整でき、冷たい風の日もしっかりガードします。\n小型〜大型犬まで対応。サイズは首回り・胸囲・着丈を測ってお選びください。\nカラー\nブラック／ブルー／レッド／ネイビー／グリーン／バーガンディ／ベージュ\nサイズ表\n\nサイズ\n首回り\n胸囲\n着丈\n\nS\n26.5cm\n36cm\n22cm\n\nM\n29cm\n40cm\n26cm\n\nL\n32cm\n44cm\n30cm\n\nXL\n34cm\n48cm\n34cm\n\n※手作業による採寸のため、1〜2cmほどの誤差が生じる場合があります。",
+   "rating": null,
+   "reviewCount": null,
+   "ratingNote": null,
+   "reviews": [
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15584878854211",
+   "title": "グルーミングバキュームキット（7in1・吸引式）",
+   "status": "ACTIVE",
+   "handle": "grooming-vacuum-kit",
+   "price": "14800",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_main.jpg?v=1797089203",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_cup.jpg?v=1797089203",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_brush.jpg?v=1797089204",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_paw.jpg?v=1797089204"
+   ],
+   "description": "ブラッシングしながら、抜け毛はその場で吸い取る。\n\nとかした毛が部屋に飛び散らないから、お手入れのあとの掃除までラクに。ブラシ・バリカン・爪のお手入れ・隙間掃除が、これ1台でまかなえます。ページ上部の動画は、実際の使用イメージです。\n\nこれ1台でできること\n\nブラッシング＋吸引：抜け毛回収ブラシでとかしながら、毛をそのまま本体へ\n\n部分カット：バリカンで足裏などの伸びた毛をスッキリ\n\n爪のお手入れ：グラインダーでやさしく整える\n\nお部屋の掃除にも：隙間ノズルで床の毛、ブラシで服についた毛にも\n\nまとめて収納：ツールは専用ドックに一式収納\n\n使い方の流れ\n\nドックから使うツールを選ぶ\n\nブラッシングしながら抜け毛を吸引\n\n足裏・爪など細かいお手入れ\n\n集まった毛は透明カップに。いっぱいになったら捨てるだけ\n\nセット内容\n\n本体／ホース／抜け毛回収ブラシ／バリカン／爪グラインダー／隙間ノズル／クリーニングブラシ／ガイドコム／収納ドック\n\nお届け・送料について\n\nお届けは10〜15日ほど。送料は通常¥660、税込7,000円以上で送料無料です。",
    "rating": null,
    "reviewCount": null,
    "ratingNote": null,
