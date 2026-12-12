@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T22:32:53+09:00",
+ "updatedAt": "2026-12-12T11:00:55+09:00",
  "products": [
   {
    "id": "gid://shopify/Product/7840650952771",
@@ -5398,7 +5398,7 @@
   {
    "id": "gid://shopify/Product/15557056036931",
    "title": "グルーミングバキュームキット（5in1・吸引式）",
-   "status": "DRAFT",
+   "status": "ACTIVE",
    "handle": "grooming-vacuum-kit",
    "price": "14800",
    "images": [
