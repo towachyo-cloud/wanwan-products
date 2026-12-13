@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T11:01:41+09:00",
+ "updatedAt": "2026-12-13T23:14:14+09:00",
  "products": [
   {
    "id": "gid://shopify/Product/7840650952771",
@@ -2193,7 +2193,7 @@
   {
    "id": "gid://shopify/Product/15534422032451",
    "title": "コットンロープ 噛むおもちゃ（ブタ型・スクイーカー内蔵）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "cotton-rope-pig-toy",
    "price": "1980",
    "images": [
@@ -2272,7 +2272,7 @@
   {
    "id": "gid://shopify/Product/15534439727171",
    "title": "フリースコート フーディータイプ（Dリング付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "fleece-coat-hoodie",
    "price": "4980",
    "images": [
@@ -2351,7 +2351,7 @@
   {
    "id": "gid://shopify/Product/15534440448067",
    "title": "クリスマス柄ニットセーター",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "christmas-knit-sweater",
    "price": "3980",
    "images": [
@@ -2430,7 +2430,7 @@
   {
    "id": "gid://shopify/Product/15534440677443",
    "title": "恐竜なりきりフリースパーカー",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "dinosaur-hoodie",
    "price": "3280",
    "images": [
@@ -2509,7 +2509,7 @@
   {
    "id": "gid://shopify/Product/15534440939587",
    "title": "ノープル ハーネス＋リードセット（反射材付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "no-pull-harness-set",
    "price": "5480",
    "images": [
@@ -2588,7 +2588,7 @@
   {
    "id": "gid://shopify/Product/15534441168963",
    "title": "チェック柄ハーネス＋リードセット（小型犬用）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "plaid-harness-set",
    "price": "4280",
    "images": [
@@ -2667,7 +2667,7 @@
   {
    "id": "gid://shopify/Product/15534441398339",
    "title": "ぬいぐるみ スクイーカートイ（アニマル型）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "plush-squeaky-toy",
    "price": "2398",
    "images": [
@@ -2746,7 +2746,7 @@
   {
    "id": "gid://shopify/Product/15534441627715",
    "title": "動く！バウンスピッグボール（電動インタラクティブ）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "bouncing-pig-ball",
    "price": "2980",
    "images": [
@@ -2825,7 +2825,7 @@
   {
    "id": "gid://shopify/Product/15534442512451",
    "title": "ドーナツ型 もふもふベッド",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "donut-pet-bed",
    "price": "4980",
    "images": [
@@ -2904,7 +2904,7 @@
   {
    "id": "gid://shopify/Product/15534442676291",
    "title": "自己発熱ペットマット（電気不要・洗濯可）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "self-warming-mat",
    "price": "1980",
    "images": [
@@ -2983,7 +2983,7 @@
   {
    "id": "gid://shopify/Product/15534442971203",
    "title": "ステンレスペットボトル（折りたたみシリコンボウル付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "stainless-pet-bottle",
    "price": "1980",
    "images": [
@@ -3062,7 +3062,7 @@
   {
    "id": "gid://shopify/Product/15534443233347",
    "title": "2in1 ウォーターボトル（フード収納付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "2in1-water-bottle",
    "price": "2480",
    "images": [
@@ -3141,7 +3141,7 @@
   {
    "id": "gid://shopify/Product/15534443528259",
    "title": "多機能伸縮リード（給水ボトル・ボウル・うんち袋入れ内蔵）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "multifunction-leash",
    "price": "2980",
    "images": [
@@ -3220,7 +3220,7 @@
   {
    "id": "gid://shopify/Product/15534448148547",
    "title": "ふわもこフリースベスト（小型犬用）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "fleece-vest",
    "price": "3480",
    "images": [
@@ -3299,7 +3299,7 @@
   {
    "id": "gid://shopify/Product/15534448279619",
    "title": "中綿ジャケットベスト（チェストストラップ付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "padded-jacket-vest",
    "price": "5980",
    "images": [
@@ -3378,7 +3378,7 @@
   {
    "id": "gid://shopify/Product/15534448574531",
    "title": "大型犬用ハーネス＋リードセット（反射材・脱走防止）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "large-dog-harness-set",
    "price": "6980",
    "images": [
@@ -3457,7 +3457,7 @@
   {
    "id": "gid://shopify/Product/15534560575555",
    "title": "サンタコスプレ衣装（帽子付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "santa-costume",
    "price": "3980",
    "images": [
@@ -3536,7 +3536,7 @@
   {
    "id": "gid://shopify/Product/15534563393603",
    "title": "トナカイなりきりフリースフーディー",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "reindeer-hoodie",
    "price": "3980",
    "images": [
@@ -3615,7 +3615,7 @@
   {
    "id": "gid://shopify/Product/15534567227459",
    "title": "チェック柄フリルワンピース（リボン・Dリング付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "plaid-frill-dress",
    "price": "4280",
    "images": [
@@ -3694,7 +3694,7 @@
   {
    "id": "gid://shopify/Product/15534568767555",
    "title": "クマ耳もこもこボアパーカー",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "bear-boa-hoodie",
    "price": "4480",
    "images": [
@@ -3773,7 +3773,7 @@
   {
    "id": "gid://shopify/Product/15534570176579",
    "title": "デニムオーバーオール",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "denim-overalls",
    "price": "4980",
    "images": [
@@ -3852,7 +3852,7 @@
   {
    "id": "gid://shopify/Product/15534571159619",
    "title": "フード付きレインコート（透明バイザー）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "raincoat-visor-hood",
    "price": "3980",
    "images": [
@@ -3931,7 +3931,7 @@
   {
    "id": "gid://shopify/Product/15534573355075",
    "title": "ソフトメッシュベストハーネス＋リードセット",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "mesh-vest-harness-set",
    "price": "3980",
    "images": [
@@ -4010,7 +4010,7 @@
   {
    "id": "gid://shopify/Product/15534575878211",
    "title": "肉球柄首輪＋リードセット",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "paw-collar-leash-set",
    "price": "2980",
    "images": [
@@ -4089,7 +4089,7 @@
   {
    "id": "gid://shopify/Product/15534576795715",
    "title": "LED光るリード（USB充電式）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "led-light-leash",
    "price": "2980",
    "images": [
@@ -4168,7 +4168,7 @@
   {
    "id": "gid://shopify/Product/15534577909827",
    "title": "デニムハーネスベスト＋リードセット",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "denim-harness-set",
    "price": "4980",
    "images": [
@@ -4247,7 +4247,7 @@
   {
    "id": "gid://shopify/Product/15534578827331",
    "title": "2頭引きバンジーリードカプラー（衝撃吸収・反射）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "double-leash-coupler",
    "price": "3980",
    "images": [
@@ -4326,7 +4326,7 @@
   {
    "id": "gid://shopify/Product/15534580334659",
    "title": "リボン付きラインストーン首輪",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "rhinestone-bow-collar",
    "price": "2480",
    "images": [
@@ -4405,7 +4405,7 @@
   {
    "id": "gid://shopify/Product/15534581907523",
    "title": "ノーズワークマット（知育・早食い防止）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "snuffle-mat",
    "price": "3980",
    "images": [
@@ -4484,7 +4484,7 @@
   {
    "id": "gid://shopify/Product/15534583840835",
    "title": "おやつディスペンサーボール（知育トイ）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "treat-dispenser-ball",
    "price": "2480",
    "images": [
@@ -4563,7 +4563,7 @@
   {
    "id": "gid://shopify/Product/15534584987715",
    "title": "ラテックススクイーカートイ（アニマル型）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "latex-squeaky-toy",
    "price": "1480",
    "images": [
@@ -4640,7 +4640,7 @@
   {
    "id": "gid://shopify/Product/15534586560579",
    "title": "自動飛行ボール（UFOインタラクティブ・LED）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "flying-orb-ball",
    "price": "3980",
    "images": [
@@ -4719,7 +4719,7 @@
   {
    "id": "gid://shopify/Product/15534587904067",
    "title": "電動スマートボール（自動回転・LED）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "smart-rolling-ball",
    "price": "3480",
    "images": [
@@ -4796,7 +4796,7 @@
   {
    "id": "gid://shopify/Product/15534588887107",
    "title": "自動ボールランチャー（ボール投げマシン）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "auto-ball-launcher",
    "price": "6480",
    "images": [
@@ -4875,7 +4875,7 @@
   {
    "id": "gid://shopify/Product/15534590459971",
    "title": "自動給餌器 タイマー式（4L・音声録音付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "auto-feeder-timer-4l",
    "price": "7980",
    "images": [
@@ -4954,7 +4954,7 @@
   {
    "id": "gid://shopify/Product/15534591934531",
    "title": "自動給餌器 WiFiカメラ付き（5L・アプリ対応）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "auto-feeder-wifi-camera-5l",
    "price": "12800",
    "images": [
@@ -5033,7 +5033,7 @@
   {
    "id": "gid://shopify/Product/15534593015875",
    "title": "ペットステップ 3段（洗えるカバー付き）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "pet-steps-3tier",
    "price": "6980",
    "images": [
@@ -5112,7 +5112,7 @@
   {
    "id": "gid://shopify/Product/15534594293827",
    "title": "防水ペットブランケット（ソファカバー・リバーシブル）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "waterproof-sofa-blanket",
    "price": "4980",
    "images": [
@@ -5191,7 +5191,7 @@
   {
    "id": "gid://shopify/Product/15534595375171",
    "title": "ペット用ヒーターマット（温度調整・防水）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "pet-heating-pad",
    "price": "4480",
    "images": [
@@ -5270,7 +5270,7 @@
   {
    "id": "gid://shopify/Product/15534596620355",
    "title": "LEDライト付きマナー袋ディスペンサー",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "led-poop-bag-dispenser",
    "price": "1980",
    "images": [
@@ -5349,7 +5349,7 @@
   {
    "id": "gid://shopify/Product/15534597537859",
    "title": "お散歩セーフティライト（クリップ式LED）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "clip-safety-light",
    "price": "1480",
    "images": [
@@ -6285,20 +6285,103 @@
    ]
   },
   {
-   "id": "gid://shopify/Product/15584878854211",
+   "id": "gid://shopify/Product/15586464858179",
+   "title": "こぼれない水飲みボウル（フローティングプレート式）",
+   "status": "DRAFT",
+   "handle": "koborenai-water-bowl",
+   "price": "4480",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img1.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img2_jp.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img3_jp.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img4_jp.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img5.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img6_jp.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img7.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img8.jpg?v=1797149224",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/img9.jpg?v=1797149224"
+   ],
+   "description": "「飲むたびに床が水浸し」を卒業。水はね・こぼれを抑える、フローティングプレート式の水飲みボウルです。\n\n水面に浮くプレートが、愛犬・愛猫の飲む量に合わせて少しずつ水を出します。がぶ飲みによる水はねやこぼれを抑え、口周りの毛も濡れにくい設計です。\n\nこんなお悩みに\n\n🚫 水飲みの周りがいつもびしょびしょ\n\n✨ 床の水拭き掃除を減らしたい\n\n🐶 口周りの毛が濡れてベタつくのが気になる\n\n💧 お留守番中も、こぼれを気にせずお水を置いておきたい\n\n特長\n\nフローティングプレート式：プレートが水位に合わせて浮き沈みし、飲む分だけ水が出ます\n\n水はね・こぼれを抑制：勢いよく飲んでも水が飛び散りにくい構造です\n\n口周りの毛が濡れにくい：少しずつ飲めるので、顎や胸の毛がびしょびしょになりにくくなります\n\n全パーツ分解OK：本体・プレート・固定リングの3パーツに分解でき、隅々まで洗えます\n\nセット内容\n\nボウル本体 ×1\n\nフローティングプレート ×1\n\n固定リング ×1\n\n使い方\n\nボウルに水を入れます\n\nフローティングプレートを水面に浮かべます\n\n固定リングをはめて完成です\n\n仕様\n\n素材：ABS樹脂、PP\n\nカラー：ホワイト／グレー／ピンク／ブルー（フローティングプレートの色）\n\n対象：犬・猫\n\n※お手入れは、分解しての水洗いがおすすめです。\n\nよくある質問\n\nQ. 猫にも使えますか？\nはい。犬・猫どちらにもお使いいただけます。\n\nQ. 丸洗いできますか？\n3つのパーツに分解できるので、内側までしっかり洗えます。\n\n配送・返品について\n\nお届けはご注文から10〜15日ほど。送料は660円、税込7,000円以上のご注文で送料無料です。返品・交換については店舗のポリシーをご確認ください。",
+   "rating": null,
+   "reviewCount": null,
+   "ratingNote": null,
+   "reviews": [
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15586648424515",
    "title": "グルーミングバキュームキット（7in1・吸引式）",
    "status": "ACTIVE",
    "handle": "grooming-vacuum-kit",
    "price": "14800",
    "images": [
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_main.jpg?v=1797089203",
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_cup.jpg?v=1797089203",
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_brush.jpg?v=1797089204",
-    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/vac_paw.jpg?v=1797089204"
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/sb_room.webp?v=1797169287",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/sb_cup.webp?v=1797169293",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/sb_brushing.webp?v=1797169298"
    ],
-   "description": "ブラッシングしながら、抜け毛はその場で吸い取る。\n\nとかした毛が部屋に飛び散らないから、お手入れのあとの掃除までラクに。ブラシ・バリカン・爪のお手入れ・隙間掃除が、これ1台でまかなえます。ページ上部の動画は、実際の使用イメージです。\n\nこれ1台でできること\n\nブラッシング＋吸引：抜け毛回収ブラシでとかしながら、毛をそのまま本体へ\n\n部分カット：バリカンで足裏などの伸びた毛をスッキリ\n\n爪のお手入れ：グラインダーでやさしく整える\n\nお部屋の掃除にも：隙間ノズルで床の毛、ブラシで服についた毛にも\n\nまとめて収納：ツールは専用ドックに一式収納\n\n使い方の流れ\n\nドックから使うツールを選ぶ\n\nブラッシングしながら抜け毛を吸引\n\n足裏・爪など細かいお手入れ\n\n集まった毛は透明カップに。いっぱいになったら捨てるだけ\n\nセット内容\n\n本体／ホース／抜け毛回収ブラシ／バリカン／爪グラインダー／隙間ノズル／クリーニングブラシ／ガイドコム／収納ドック\n\nお届け・送料について\n\nお届けは10〜15日ほど。送料は通常¥660、税込7,000円以上で送料無料です。",
-   "rating": "4.8",
-   "reviewCount": "655",
+   "description": "とかした毛を、その場で吸い取る。グルーミングと掃除が、1台で終わります。\n\nブラシやバリカンにホースをつなぐ吸引式だから、抜け毛が床や服に散らかりません。とかす・抜け毛を取る・カットする、まで付属ツールでひと通りそろいます。\n\nセット内容\n\n本体（ダストカップ 2.5L）・ホース\n\nグルーミングブラシ\n\n抜け毛取りツール 2種\n\nバリカン（ガイドコーム6種：3・6・9・12・15・18mm）\n\n隙間ノズル\n\nクリーニングブラシ\n\n使い方\n\n使いたいツールをホース先端に付け替えるだけ。吸引力は本体のダイヤルでMIN〜MAXに調整できます。たまった毛は、透明カップでひと目で分かります。\n\nプラグ規格について\n\nプラグは、日本のコンセント（Aタイプ）でそのまま使えるUSプラグ仕様です。\n\nお届けについて\n\nご注文後に仕入先から直送します。お届け目安は10〜15日ほどで、追跡番号をお知らせします。送料は¥660、税込¥7,000以上のご注文で無料です。",
+   "rating": null,
+   "reviewCount": null,
    "ratingNote": null,
    "reviews": [
     {
