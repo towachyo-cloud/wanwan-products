@@ -1,10 +1,10 @@
 {
- "updatedAt": "2026-12-17T11:00:50+09:00",
+ "updatedAt": "2026-12-17T15:59:32+09:00",
  "products": [
   {
    "id": "gid://shopify/Product/7840650952771",
    "title": "CRAFTERRA マグネットブロック",
-   "status": "ARCHIVED",
+   "status": "ACTIVE",
    "handle": "crafterra-繋がるマグネットブロック",
    "price": "7980",
    "images": [
@@ -6371,7 +6371,7 @@
   {
    "id": "gid://shopify/Product/15586648424515",
    "title": "グルーミングバキュームキット（7in1・吸引式）",
-   "status": "ACTIVE",
+   "status": "DRAFT",
    "handle": "grooming-vacuum-kit",
    "price": "19800",
    "images": [
