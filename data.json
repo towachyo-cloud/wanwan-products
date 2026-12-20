@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:00:04+09:00",
+ "updatedAt": "2026-12-20T10:59:59+09:00",
  "products": [
   {
    "id": "gid://shopify/Product/7840650952771",
@@ -6382,6 +6382,83 @@
    "description": "とかした毛を、その場で吸い取る。グルーミングと掃除が、1台で終わります。\n\nブラシやバリカンにホースをつなぐ吸引式だから、抜け毛が床や服に散らかりません。とかす・抜け毛を取る・カットする、まで付属ツールでひと通りそろいます。\n\nセット内容\n\n本体（ダストカップ 2.5L）・ホース\n\nグルーミングブラシ\n\n抜け毛取りツール 2種\n\nバリカン（ガイドコーム6種：3・6・9・12・15・18mm）\n\n隙間ノズル\n\nクリーニングブラシ",
    "rating": "4.8",
    "reviewCount": "12777",
+   "ratingNote": null,
+   "reviews": [
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    },
+    {
+     "name": "",
+     "stars": "",
+     "text": "",
+     "image": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15610897793091",
+   "title": "光るキューブ（23個セット）",
+   "status": "ACTIVE",
+   "handle": "光るキューブ-23個セット",
+   "price": "2000",
+   "images": [
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/led-cube-main.jpg?v=1797662690",
+    "https://cdn.shopify.com/s/files/1/0707/7032/7619/files/led-cube-sub.jpg?v=1797662690"
+   ],
+   "description": "マグネットブロックに追加できる、LEDで光るキューブ23個のセットです。押すたびに光り方が変わります。\nお持ちのマグネットブロック（200／300／500ピース）と組み合わせてお使いください。※この商品だけでは遊べません。本体とあわせてご購入ください。",
+   "rating": null,
+   "reviewCount": null,
    "ratingNote": null,
    "reviews": [
     {
